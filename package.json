@@ -16,7 +16,7 @@
     "@types/node": "^26.1.0",
     "esbuild": "0.28.1",
     "typescript": "^5.8.3",
-    "vite": "^7.3.7",
+    "vite": "^7.3.8",
     "vitest": "^4.1.12"
   },
   "packageManager": "pnpm@9.15.4",
